@@ -1,4 +1,4 @@
-<img src="skyline.svg" width="100%" alt="Sarthak Raj — What makes a headline worth trusting?">
+<p align="center"><img src="glitch.png" width="420" alt="Glitch Reality — Not everything you see is real"></p>
 
 <p align="center">I like projects that start with an everyday question.</p>
 
@@ -11,6 +11,7 @@
 <p align="center"><img src="languages.svg" width="60%" alt="Language breakdown across eight public repositories, including clones"></p>
 
 <p align="center"><a href="https://github.com/sarthakraj1?tab=repositories">All projects</a>　·　<a href="https://github.com/sarthakraj1/NewsScopeAi2.0/issues/new">Suggest a NewsScope feature</a>　·　<a href="https://github.com/sarthakraj1/Weather-App/blob/HEAD/script.js">Read the weather lookup code</a></p>
+
 
 
 
